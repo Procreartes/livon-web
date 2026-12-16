@@ -9,10 +9,12 @@
     <meta property="og:description" content="Producción de eventos, distribución artística, consultoría y asociacionismo en Canarias.">
     <meta property="og:type" content="website">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="canonical" href="https://grupolivon.com/">
+    <link rel="stylesheet" href="/fonts/letras.css">
+    <link rel="stylesheet" href="/fonts/iconos.css">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Organization","name":"Grupo Livon","legalName":"GRUPO LIVON, S.L.","taxID":"B75793356","url":"https://grupolivon.com/","logo":"https://grupolivon.com/img/logo-livon.png","email":"hola@grupolivon.com","telephone":"+34609627452","address":{"@type":"PostalAddress","streetAddress":"Calle Hoya del Parrado, 4, Bloque Bis","postalCode":"35017","addressLocality":"Las Palmas de Gran Canaria","addressRegion":"Las Palmas","addressCountry":"ES"}}
+    </script>
 
     <style>
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -352,14 +354,14 @@
         /* ============================================
            LEGAL
            ============================================ */
-        .legal-section { background: var(--black); color: rgba(232, 227, 220, 0.4); }
+        .legal-section { background: var(--black); color: rgba(232, 227, 220, 0.72); }
         .legal-content {
             display: flex; align-items: center;
             justify-content: space-between; padding: 40px 0;
         }
         .legal-links { display: flex; gap: 32px; }
         .legal-links a {
-            color: rgba(232, 227, 220, 0.4); text-decoration: none;
+            color: rgba(232, 227, 220, 0.72); text-decoration: none;
             font-size: 0.8rem; letter-spacing: 1px;
             transition: color var(--transition);
         }
@@ -501,36 +503,35 @@
             </div>
 
             <div class="empresas-grid">
-                <a href="#" class="empresa-card reveal">
+                <a href="https://dislateproducciones.com/" target="_blank" rel="noopener" class="empresa-card reveal">
                     <img src="img/logo-dislate.png" alt="Dislate Producciones" class="empresa-logo">
                     <div class="empresa-tipo">Producción de eventos</div>
                     <h3>Dislate Producciones</h3>
                     <p>Producción integral de eventos, espectáculos y festivales. Desde la idea hasta el escenario, nos encargamos de que cada proyecto cobre vida con la máxima calidad.</p>
-                    <span class="card-arrow">Próximamente →</span>
+                    <span class="card-arrow">Ver la web →</span>
                 </a>
 
-                <a href="#" class="empresa-card reveal">
+                <div class="empresa-card reveal">
                     <div class="empresa-icon buque"><i class="fas fa-ship"></i></div>
                     <div class="empresa-tipo">Distribución artística</div>
                     <h3>Me Cabe un Buque</h3>
                     <p>Representación y distribución de artistas y espectáculos. Conectamos talento con escenarios, gestionando giras, contrataciones y desarrollo de carrera artística.</p>
-                    <span class="card-arrow">Próximamente →</span>
-                </a>
+                </div>
 
-                <a href="#" class="empresa-card reveal">
+                <a href="https://naroeconsulting.com/" target="_blank" rel="noopener" class="empresa-card reveal">
                     <img src="img/logo-naroe.png" alt="Naroe Consulting" class="empresa-logo">
                     <div class="empresa-tipo">Consultoría</div>
                     <h3>Naroe Consulting</h3>
                     <p>Consultoría estratégica, comunicación y desarrollo de proyectos. Ayudamos a empresas e instituciones a encontrar su camino con claridad y visión de futuro.</p>
-                    <span class="card-arrow">Próximamente →</span>
+                    <span class="card-arrow">Ver la web →</span>
                 </a>
 
-                <a href="#" class="empresa-card reveal">
+                <a href="https://asociacionescanarias.com/" target="_blank" rel="noopener" class="empresa-card reveal">
                     <div class="empresa-icon asociaciones"><i class="fas fa-handshake"></i></div>
                     <div class="empresa-tipo">Asociacionismo</div>
                     <h3>Asociaciones Canarias</h3>
                     <p>Plataforma de apoyo al tejido asociativo canario. Facilitamos herramientas, formación y acompañamiento para que las asociaciones crezcan y se profesionalicen.</p>
-                    <span class="card-arrow">Próximamente →</span>
+                    <span class="card-arrow">Ver la web →</span>
                 </a>
             </div>
         </div>
@@ -561,7 +562,7 @@
                     </div>
                     <div class="info-item">
                         <i class="fas fa-map-marker-alt"></i>
-                        <span style="color: rgba(232,227,220,0.7);">Las Palmas de Gran Canaria</span>
+                        <span style="color: rgba(232,227,220,0.7);">Calle Hoya del Parrado, 4, Bloque Bis<br>35017 Las Palmas de Gran Canaria</span>
                     </div>
 
                     <div class="social-links">
@@ -581,11 +582,11 @@
         <div class="container">
             <div class="legal-content">
                 <div class="legal-links">
-                    <a href="#aviso-legal">Aviso Legal</a>
-                    <a href="#privacidad">Política de Privacidad</a>
-                    <a href="#cookies">Política de Cookies</a>
+                    <a href="/aviso-legal">Aviso Legal</a>
+                    <a href="/privacidad">Política de Privacidad</a>
+                    <a href="/cookies">Política de Cookies</a>
                 </div>
-                <span class="legal-copy">© 2026 Grupo Livon. Todos los derechos reservados.</span>
+                <span class="legal-copy">© 2026 GRUPO LIVON, S.L. · CIF B75793356<br>Calle Hoya del Parrado, 4, Bloque Bis, 35017 Las Palmas de Gran Canaria</span>
             </div>
         </div>
     </section>
